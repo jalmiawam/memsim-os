@@ -12,6 +12,7 @@ Buka Command Prompt (CMD) lalu jalankan:
 ```cmd
 cd /d D:\py\memsim
 py memsim.py
+
 ## Antarmuka Grafis (`memsim_gui.py`)
 
 Selain mode baris perintah pada `memsim.py`, proyek ini menyediakan antarmuka grafis **`memsim_gui.py`** untuk mempermudah pengamatan alokasi memori secara visual di Windows.
